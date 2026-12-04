@@ -70,8 +70,10 @@ I enjoy owning a product end to end — web, desktop, mobile, servers and ops.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ces2388&show_icons=true&hide_border=true&theme=tokyonight" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ces2388&layout=compact&hide_border=true&theme=tokyonight" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ces2388&theme=tokyonight" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ces2388&theme=tokyonight" />
+
+<img src="https://streak-stats.demolab.com/?user=ces2388&theme=tokyonight&hide_border=true" />
 
 </div>
 
